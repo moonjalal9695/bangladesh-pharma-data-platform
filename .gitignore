@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+dbt_pharma/target/
+dbt_pharma/logs/
+dbt_pharma/dbt_packages/
